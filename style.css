@@ -1,0 +1,243 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #121212; /* Fond sombre d'ambiance */
+    color: #e0e0e0;
+    line-height: 1.6;
+    padding-bottom: 40px;
+}
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- HEADER --- */
+header {
+    background: linear-gradient(135deg, #1e1e1e 0%, #0a0a0a 100%);
+    border-bottom: 2px solid #333;
+    padding: 40px 20px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 3rem;
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    text-shadow: 0 4px 10px rgba(255,255,255,0.1);
+}
+
+
+.intro-box {
+    background-color: #1e1e1e;
+    border: 1px solid #333;
+    border-radius: 8px;
+    padding: 25px;
+    margin-bottom: 30px;
+    font-size: 1.1rem;
+}
+
+.card {
+    background-color: #1e1e1e;
+    border: 1px solid #333;
+    border-radius: 8px;
+    padding: 30px;
+    margin-bottom: 30px;
+}
+
+.card h2 {
+    color: #fff;
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+    border-bottom: 1px solid #444;
+    padding-bottom: 10px;
+}
+
+.subtitle {
+    font-style: italic;
+    color: #aaa;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.sub-card {
+    background-color: #262626;
+    border: 1px solid #444;
+    border-radius: 6px;
+    padding: 20px;
+}
+
+.sub-card h3 {
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+.info-text {
+    font-size: 0.9rem;
+    color: #aaa;
+    margin-bottom: 10px;
+}
+
+/*-- Listes -- */
+ul {
+    list-style-position: inside;
+    margin-left: 5px;
+}
+
+li {
+    margin-bottom: 12px;
+}
+
+li strong {
+    color: #fff;
+}
+
+/* --- Images --- */
+.image-box {
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+.image-box img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+    border: 1px solid #333;
+    object-fit: cover;
+}
+.grid-two-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.gap-small {
+    gap: 20px;
+}
+
+
+/* Pour les tablettes et mobiles (Écrans inférieurs à 800px) */
+@media (max-width: 800px) {
+    header h1 {
+        font-size: 2.2rem;
+    }
+
+    /* Force le passage de 2 colonnes à 1 seule colonne */
+    .grid-two-columns {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .card, .intro-box {
+        padding: 20px;
+    }
+
+    .alignment-fix {
+        display: flex;
+        flex-direction: column;
+    }
+}
+
+/* Pour les petits mobiles (Écrans inférieurs à 480px) */
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 1.8rem;
+    }
+    
+    body {
+        font-size: 0.95rem;
+    }
+}
+
+/*-- MENU BURGER --*/
+
+/* On cache la case à cocher */
+#menu-toggle {
+    display: none;
+}
+
+/* Bouton burger */
+.burger {
+    font-size: 30px;
+    cursor: pointer;
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    z-index: 3;
+    color: white;
+}
+
+/* Menu latéral */
+.menu {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 250px;
+    height: 100%;
+    background-color: #222;
+    padding: 30px;
+    box-sizing: border-box;
+
+    transform: translateX(-100%);
+    transition: transform 0.5s ease;
+
+    z-index: 5;
+}
+
+/* Liens du menu */
+.menu a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px 0;
+}
+
+/* Survol des liens */
+.menu a:hover {
+    color: gray;
+}
+
+/* Bouton fermer */
+.close {
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+    display: block;
+    text-align: right;
+}
+
+/* Fond sombre */
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.5s ease;
+
+    z-index: 4;
+}
+
+/* Ouvrir le menu */
+#menu-toggle:checked ~ .menu {
+    transform: translateX(0);
+}
+
+/* Afficher le fond sombre */
+#menu-toggle:checked ~ .overlay {
+    opacity: 1;
+    visibility: visible;
+}

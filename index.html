@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hollow Knight</title>
+    <link rel="stylesheet" href="style.css">  <!-- fais le lien avec le script en css -->
+</head>
+<body>
+        <header>
+        <div class="header-container">
+            <h1>Hollow Knight</h1>
+            <button id= "toggle-light-mode" onclick="changeMode()">Changer de mode</button> <!-- permet au bouton sous le titre d'activer la focntion pour changer le mode -->
+            
+            <!-- Case à cocher qui contrôle le menu -->
+                <input type="checkbox" id="menu-toggle">
+
+            <!-- Bouton pour ouvrir -->
+                <label for="menu-toggle" class="burger">
+                ☰
+                </label>
+
+            <!-- Fond sombre derrière le menu -->
+                <label for="menu-toggle" class="overlay"></label>
+
+            <!-- Menu latéral -->
+                <nav class="menu">
+                <label for="menu-toggle" class="close">
+                ✕
+                </label>
+
+            <h2>Mon menu</h2>
+                <a href="#introduction">Le jeu</a> <!-- permet de rediriger le visiteur à la partie souhaité en cliquant sur les titres du menu -->
+                <a href="#sorts-capacités">Les sorts et capacités</a> <!-- le href cherche l'Id spécifié icic comme "#sorts-capacités" et emmène la personne jusqu'à la section dont c'est l'Id-->
+                <a href="#les-fins">Les différentes fins</a>
+                </nav>
+        </div>
+        </header>
+
+    <main class="container">
+               <!-- Section Introduction -->
+        <section class="intro-box" id ="introduction">
+            <p><strong>Hollow Knight</strong> est un jeu vidéo indépendant de type metroidvania développé et édité par Team Cherry, un petit studio australien dont il est la première réalisation commerciale. Il sort en 2017 sur PC (Windows, Mac et Linux), puis en 2018 sur les consoles Nintendo Switch, PlayStation 4 et Xbox One. Son développement à long terme a en grande partie été rendu possible par un important financement participatif sur la plate-forme Kickstarter.</p>
+        </section>
+
+        <!-- Section Présentation (Image + Synopsis) -->
+        <div class="grid-two-columns">
+            <div class="image-box">
+                <img id="Hollow knight.webp" src="Hollow knight.webp" alt="Image de présentation du jeu">
+                <button onclick="afficherImage()">Afficher / Cacher</button> <!-- permet au bouton sous l'image d'activer la fonction pour la cacher -->
+            </div>
+            
+            <section class="card synopsis-box">
+                <h2>Synopsis</h2>
+                <p>L'intrigue du jeu suit la quête d'un chevalier insectoïde devant pénétrer les tréfonds du royaume d'Hallownest et y éradiquer l'entité maléfique qui a été scellée en des temps immémoriaux au sein du Hollow Knight : Radiance. Seulement, le sceau fixé par le vaisseau n'est pas parfait et finit par faiblir ; l'influence de l'entité se ressent ainsi une nouvelle fois au travers d'une infection qui ronge le royaume et contamine peu à peu la plupart des insectes autochtones en infiltrant leurs rêves. Au fil de son voyage, le chevalier comprend qu'il est lui-même un vaisseau conçu par le Roi pâle, l'ancien roi d'Hallownest, pour contenir Radiance et protéger le royaume de la ruine, en prenant la place de l'ancien vaisseau en tant que Hollow Knight.</p>
+            </section>
+        </div>
+
+        <!-- Section Sorts et Capacités -->
+        <section class="card full-width-card" id="sorts-capacités">
+            <h2>Les sorts et capacités</h2>
+            <p class="subtitle">Dans Hollow Knight, le chevalier débloque de nombreuses capacités très utiles pour avancer dans Hallownest :</p>
+            
+            <div class="grid-two-columns gap-small">
+                <div class="sub-card">
+                    <h3>Les sorts</h3>
+                    <p class="info-text">(Les sorts consomment de l'âme, que l'on peut obtenir en frappant des monstres. De plus, certains sorts sont améliorables au fil de l'histoire) :</p>
+                    <ul>
+                        <li><strong>Canaliser :</strong> le chevalier se concentre et s'immobilise pour récupérer des points de vie.</li>
+                        <li><strong>Esprit Vengeur :</strong> projectile d'âme qui transperce les cibles (amélioration : montant des dégâts doublés, le sort traverse maintenant les murs et obstacles).</li>
+                        <li><strong>Élan ravageur :</strong> charge au sol ainsi que trois impacts de zone à l'atterissage (amélioration : puissance doublée et invincibilité au sol augmentée).</li>
+                        <li><strong>Spectres Hurleurs :</strong> zones de dégâts au-dessus du personnage (amélioration : boost de puissance et augmentation de la taille du sort).</li>
+                    </ul>
+                </div>
+
+                <div class="sub-card">
+                    <h3>Les capacités</h3>
+                    <ul>
+                        <li><strong>Cape d'ailes de papillon :</strong> permet de s'élancer en avant.</li>
+                        <li><strong>Pince de mantes :</strong> permet de sauter contre les murs.</li>
+                        <li><strong>Cœur de cristal :</strong> permet d'utiliser le dash de cristal, un dash infini tant qu'on ne rencontre pas un obstacle.</li>
+                        <li><strong>Ailes de monarque :</strong> permet de s'élancer une nouvelle fois dans les airs.</li>
+                        <li><strong>Larme d'Isma :</strong> permet de nager dans l'acide.</li>
+                        <li><strong>Cape des ombres :</strong> amélioration de la cape permettant de traverser les ennemis avec un temps de recharge.</li>
+                        <li><strong>Aiguillon des Rêves :</strong> arme pouvant être utilisée pour révéler des rêves cachés ou ouvrir des portails.</li>
+                        <li><strong>Portail des Rêves :</strong> permet d'apposer une marque à laquelle on peut se téléporter de (presque) n'importe où. Une seule marque possible à la fois.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Les Fins -->
+        <div class="grid-two-columns alignment-fix" id="les-fins">
+            <section class="card fins-box">
+                <h2>Les différentes fins</h2>
+                <p>Hollow Knight possède différentes fins basées sur les actions que le joueur décide de faire. Voici les 3 principales :</p>
+                <ul>
+                    <li><strong>Hollow Knight :</strong> la fin accessible de base. Le joueur suit l'histoire normalement, élimine les Rêveurs (des personnages servant de sceaux au Temple renfermant le Hollow Knight) ainsi que le Hollow Knight lui-même, absorbant l'infection qui le rongeait et prenant ainsi sa place de vaisseau contenant l'infection.</li>
+                    <li><strong>Dream No More :</strong> cette fois-ci, le joueur suit l'histoire de la Voyante et de l'Aiguillon des Rêves. Il découvre ainsi les secrets d'Hallownest et du Roi Pâle, lui permettant de découvrir sa vraie nature : il est fait de vide, une substance antique surpuissante qui corrompt les êtres. Il améliore donc sa propre puissance ainsi que celle de l'Aiguillon des Rêves, ce qui lui permet de s'immiscer dans les rêves de l'Hollow Knight pour battre Radiance, éliminant l'infection pour de bon de la surface du royaume.</li>
+                    <li><strong>Embrace the Void :</strong> pour réaliser cette fin, le joueur doit d'abord rencontrer la Chasseuse de Dieu, un personnage issu de l'extension "Godhome". Une fois frappée par l'Aiguillon des rêves, elle nous ouvre l'accès à la Maison des Dieux, un lieu où l'on peut recombattre tous les boss déjà vaincus lors des "panthéons", des épreuves sous formes de boss à affronter d'affilée pour arriver au bout. Le joueur doit battre les 5 panthéons, et en particulier le Panthéon d'Hallownest, composé de l'intégralité des boss du jeu dont des versions améliorées de ceux-ci, tels que le Vaisseau Pur (la représentation de l'Hollow Knight s'il n'avait pas été corrompu), ou encore l'adversaire final, Radiance Véritable, le plus dur de tous les boss. En le tuant, le joueur adopte sa véritable forme en devenant le Shade Lord ("Seigneur des ombres"), lui permettant de détruire totalement Radiance et d'éliminer toute trace du Dieu dans Hallownest.</li>
+                </ul>
+            </section>
+
+            <div class="image-box">
+                <img src="Godhome.webp" alt="Image de promotion du dlc Godhome">
+                <p>Image promotionelle de l'extension "Godhome"</p>
+                <img src="grimm.jpg" alt="Image de promotion du dlc Grimm Troupe">
+                <p>Image promotionelle de l'extension "Grimm Troupe", une autre des extensions majeures</p>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div class="footer-container">
+            <p class="bottom-title"> Développé avec passion depuis les tréfonds d'Hallownest.</p>
+            <a href="#" class="back-to-top">Remonter ↑</a> <!--remmène en haut lorsqu'on clique sur le texte car # correspond au début de la page. C'est comme si on relançait la page sans pour autant l'actualiser -->
+        </div>
+    </footer>
+    <script src="main.js" defer></script> <!-- fait le lien entre le script HTML et le script de javascript "main.js"-->
+</body>
+</html>
